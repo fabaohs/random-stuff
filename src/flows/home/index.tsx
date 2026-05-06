@@ -50,7 +50,7 @@ export function Home() {
               te sentir; não me aceitaria olhar no espelho sabendo que um dia te
               deixei partir."
             </p>
-            <footer className="mt-6 flex">
+            <footer className="mt-6">
               <p className="font-script text-3xl text-primary">Te amo</p>
               <p className="mt-1 text-xs tracking-[0.3em] text-muted-foreground uppercase">
                 Henrique &amp; Juliano
